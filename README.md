@@ -1,6 +1,6 @@
 # Hi there, I'm Yagna Yamala 👋
 
-A passionate **Python Developer** and final-year Computer Science student driven by a love for **AI/ML**, **full-stack web development**, and **software automation**. 
+A passionate **Python Developer** and Final Year Computer Science student driven by a love for **AI/ML**, **Full Stack web Wevelopment**, and **Software Automation**. 
 
 ---
 
@@ -8,13 +8,13 @@ A passionate **Python Developer** and final-year Computer Science student driven
 * 🎓 **Education:** Pursuing B.Tech in CSE at Andhra Engineering College (2022–2026)
 * 💻 **Current Focus:** Building intelligent applications using **Python**, **LLMs**, and **Django**
 * 💼 **Experience:** Python Intern at Vaarada IT Solutions & Data Science Intern at YBI Foundation
-* 🏅 **Leadership:** NCC 'B' Certificate Holder & former Kabaddi Team Captain
+* 🏅 **Leadership:** NCC 'B' Certificate Holder
 * 💡 **Interests:** Public Speaking, Content Writing, and Exploring New Tech
 
 ---
 
 ### 📫 Connect with Me
-* 💼 **LinkedIn:** [yagna-yamala](https://www.linkedin.com/in/yagna-yamala-817637255/)
+* 💼 **LinkedIn:** [yagna yamala](https://www.linkedin.com/in/yagna-yamala-817637255/)
 * 🌐 **WorkatTech:** [yagna](https://workat.tech/profile/yagna)
 * 📧 **Email:** [yagnayamala@gmail.com](mailto:yagnayamala@gmail.com)
 ## 🌐 Socials:
