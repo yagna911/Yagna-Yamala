@@ -27,7 +27,13 @@ A passionate **Python Developer** and Final Year Computer Science student driven
 ![](https://streak-stats.demolab.com/?user=Yagna911&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Yagna911&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+## 📊 GitHub Stats:
 
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Yagna911&show_icons=true&locale=en&layout=compact" alt="Yagna911" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Yagna911&show_icons=true&locale=en" alt="Yagna911" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Yagna911&" alt="Yagna911" /></p>
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=yagna911&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
