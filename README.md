@@ -5,7 +5,7 @@ A passionate **Python Developer** and Final Year Computer Science student driven
 ---
 
 ### 🚀 About Me
-* 🎓 **Education:** Pursuing B.Tech in CSE at Andhra Engineering College (2022–2026)
+* 🎓 **Education:** B.Tech graduate in CSE at Andhra Engineering College (2022–2026)
 * 💻 **Current Focus:** Building intelligent applications using **Python**, **LLMs**, and **Django**
 * 💼 **Experience:** Python Intern at Vaarada IT Solutions & Data Science Intern at YBI Foundation
 * 🏅 **Leadership:** NCC 'B' Certificate Holder
