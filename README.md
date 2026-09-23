@@ -9,13 +9,13 @@ A passionate **Python Developer** and Final Year Computer Science student driven
 * 💻 **Current Focus:** Building intelligent applications using **Python**, **LLMs**, and **Django**
 * 💼 **Experience:** Python Intern at Vaarada IT Solutions & Data Science Intern at YBI Foundation
 * 🏅 **Leadership:** NCC 'B' Certificate Holder
-* 💡 **Interests:** Public Speaking, Content Writing, and Exploring New Tech
+* 💡 **Interests:** Public Speaking, Content Writing, Leadership
 
 ---
 
 ### 📫 Connect with Me
 * 💼 **LinkedIn:** [yagna yamala](https://www.linkedin.com/in/yagna-yamala-817637255/)
-* 🌐 **WorkatTech:** [yagna](https://workat.tech/profile/yagna)
+* 🌐 **Leetcode:** [yagna](https://leetcode.com/u/yagna_7188/)
 * 📧 **Email:** [yagnayamala@gmail.com](mailto:yagnayamala@gmail.com)
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/___yagna.___) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yagnayamala) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yagnayamala@gmail.com) 
