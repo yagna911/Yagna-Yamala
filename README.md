@@ -1,6 +1,6 @@
 # Hi there, I'm Yagna Yamala 👋
 
-A passionate **Python Developer** and Final Year Computer Science student driven by a love for **AI/ML**, **Full Stack web Wevelopment**, and **Software Automation**. 
+A passionate **Python Developer** and Final Year Computer Science student driven by a love for **AI/ML**, **Full Stack web Wevelopment**, and **Software Development**. 
 
 ---
 
